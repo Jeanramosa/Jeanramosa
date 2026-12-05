@@ -1,9 +1,8 @@
-### Hi there! I'm Jean Paul Ramos, a future Data Scientist 👋
+### Hi there! I'm Jean Paul Ramos, a Marketing Analytics Engineer & AI Automation Builder👋
 
 ### 👨🏻‍💻 About Me
 
-📊 &nbsp;CRM Automation & Data Analyst leveraging SQL and Power BI to build dashboards and reports that support strategic decision-making.  
-🎓 &nbsp;Currently studying a Bootcamp in Data Analytics, Data Science, and AI.  
+📊 &nbsp;CRM Automation & Data Analyst leveraging SQL and Power BI to build dashboards and reports that support strategic decision-making.   
 💡 &nbsp;Passionate about exploring new technologies and using them to develop innovative solutions.  
 ✍️ &nbsp;In my spare time, I work on personal Data Science and analytics projects to sharpen my skills and discover new tools.  
 💬 &nbsp;Feel free to reach out for pro bono consulting, volunteering opportunities, or just an interesting conversation.  
