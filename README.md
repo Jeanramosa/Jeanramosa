@@ -2,16 +2,19 @@
 
 **Marketing Data Analyst & ETL Developer** | Building automated data pipelines, unified marketing models, and BI solutions.
 
+---
+
 ### 👨🏻‍💻 About Me
 
 <img alt="Night Coding" src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif" align="right"/>
 
-📊 &nbsp;**Marketing Data Analyst** focused on extracting and unifying data from advertising platforms (Google Ads, Meta Ads) and CRM systems using **Python** and **SQL**.
-📈 &nbsp;Designing analytical data models and interactive dashboards in **Power BI** (Power Query & DAX) to optimize acquisition costs and funnel conversion.
-🤝 &nbsp;Acting as a technical bridge between Marketing and Data Engineering to move local data workflows into production.
-🚀 &nbsp;**Currently building:** Cloud Data Warehousing projects with **Google BigQuery**, web analytics instrumentation (**GA4 & GTM**), and AI-assisted workflows for marketing operations.
-✉️ &nbsp;Reach me at **jean.ramosar@gmail.com** for analytics discussions or collaboration.
+- 📊 &nbsp;**Marketing Data Analyst** focused on extracting and unifying data from advertising platforms (Google Ads, Meta Ads) and CRM systems using **Python** and **SQL**.
+- 📈 &nbsp;Designing analytical data models and interactive dashboards in **Power BI** (Power Query & DAX) to optimize acquisition costs and funnel conversion.
+- 🤝 &nbsp;Acting as a technical bridge between Marketing and Data Engineering to move local data workflows into production.
+- 🚀 &nbsp;**Currently building:** Cloud Data Warehousing projects with **Google BigQuery**, web analytics instrumentation (**GA4 & GTM**), and AI-assisted workflows for marketing operations.
+- ✉️ &nbsp;Reach me at **jean.ramosar@gmail.com** for analytics discussions or collaboration.
 
+---
 
 ### 🛠 &nbsp;Tech Stack
 
