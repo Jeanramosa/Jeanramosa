@@ -44,13 +44,12 @@
 
 <br>
 
-### ⚙️ &nbsp;GitHub Analytics
+### 📊 &nbsp;GitHub Analytics
 
 <p align="center">
-<a href="https://github.com/Jeanramosa">
-  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=Jeanramosa&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Jeanramosa&layout=compact&langs_count=8&theme=algolia"/>
-</a>
+  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Profile Details" width="100%" />
+  <img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub Stats" width="49%" />
+  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most Commit Language" width="49%" />
 </p>
 
 ### 🤝🏻 &nbsp;Connect with Me
