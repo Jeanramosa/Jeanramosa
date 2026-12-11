@@ -50,6 +50,7 @@
   <img height="180em" src="https://github-readme-stats-roan-ten-96.vercel.app/api?username=Jeanramosa&show_icons=true&count_private=true&include_all_commits=true&bg_color=05122A&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&hide_border=true" />
   <img height="180em" src="https://github-readme-stats-roan-ten-96.vercel.app/api/top-langs/?username=Jeanramosa&layout=compact&bg_color=05122A&title_color=58A6FF&text_color=C9D1D9&hide_border=true" />
 </p>
+
 ### 🤝🏻 &nbsp;Connect with Me
 
 <p align="center">
