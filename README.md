@@ -47,11 +47,9 @@
 ### 📊 &nbsp;GitHub Analytics
 
 <p align="center">
-  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Profile Details" width="100%" />
-  <img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub Stats" width="49%" />
-  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most Commit Language" width="49%" />
+  <img height="180em" src="https://github-readme-stats-roan-ten-96.vercel.app/api?username=Jeanramosa&show_icons=true&count_private=true&include_all_commits=true&bg_color=05122A&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&hide_border=true" />
+  <img height="180em" src="https://github-readme-stats-roan-ten-96.vercel.app/api/top-langs/?username=Jeanramosa&layout=compact&bg_color=05122A&title_color=58A6FF&text_color=C9D1D9&hide_border=true" />
 </p>
-
 ### 🤝🏻 &nbsp;Connect with Me
 
 <p align="center">
